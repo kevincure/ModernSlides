@@ -1,8 +1,22 @@
-# Modern Slides, Kevin A. Bryan, August 2025 [August 27 2026 Update], MIT License
+# Modern Slides, Kevin A. Bryan, August 2025 [October 1 2026 Update], MIT License
 
 This is a modern, very computationally light slideshow maker. It completely separates style rules from content. You can edit it completely online or download the code from github.com/kevincure/ModernSlides
  or find more similar tools at kevinbryanecon.com/tools.html
- and create your slides locally in your browser. Once your slides are set, click Download. You can upload that json file anywhere and open it with a URL query of the form ?deck=.... For example: https://kevinbryanecon.com/ModernSlides/?deck=Progress2025Class1.  I just toss my slides (in subfolders), the index.html Modern Slides program, and the style-gallery on my website and now never need a USB key. The site loads packages and fonts from the internet in real time.
+ and create your slides locally in your browser. Once your slides are set, click Download. You can upload that json file anywhere and open it with a URL query of the form ?deck=.... For example: https://kevinbryanecon.com/ModernSlides/?deck=Progress2025Class1.  If you do the php connection to your website below, you can literally just one-click the slideshow right to your website, and never need a USB key. The deck saves as a json (including any images you pasted in) if you download it. The site loads packages and fonts from the internet in real time.
+
+The way this works is that slides have a fixed design and a simple syntax. You can have your favorite AI look at the index.html and add your own design, or choose one of the 80 or so that are pre-included (and pre-vetted for quality). Given the design, you make a slide by typing, e.g. "BigText: blah blah. Columns: Image: blah.jpg --- Image: blah2.jpg End". The syntax is very simple, and below - you can learn it in 10 minutes. The design automatically centers, aligns, etc. what you typed in. When you change the style, it automatically changes the whole deck. Just like in Powerpoint, you can add/delete/hide/duplicate, and add progressive reveals, but since this runs in a browser, you can also just include a web link as the image, or a gif, or a Youtube embed, or even a whole website embed that you can use in real time. Everything runs off a single file in your web browser. Press 'e' to switch between edit and present, 'f' to go full screen, 's' to bring up the speaker notes window. You can add print notes that then print into a pdf for after talks, include speaker notes, and so on. **The idea is just complete separation of design and content, very simple content (no drag and drop nonsense), pre-vetted good slide design, and no need to USB your files everywhere**.
+
+<img width="1912" height="988" alt="image" src="https://github.com/user-attachments/assets/55c583bf-42fd-4b58-b9b9-af97fac7c8bb" />
+
+https://github.com/user-attachments/assets/86209ce4-b6a4-4ef0-a1ac-7e1af38fc61b
+
+<img width="1913" height="1195" alt="image" src="https://github.com/user-attachments/assets/517c0a7c-847c-4891-88aa-e0bc1877807d" />
+
+
+
+
+
+# How to Set up (five minutes) 
 
 We will begin with the format and syntax. If you don't mind downloading your slides and then manually uploading them to your website, all you need is the index.html file placed in a subfolder (e.g., yourwebsite.com/ModernSlides). Then for every slide deck, create a subsubfolder (/ModernSlides/TalkJan42027) and in that folder put the .json your downloaded (/ModernSlides/TalkJan42027/TalkJan42027.json). After you upload it, you are done. However, if you are willing to do ten minutes of work putting the attached .php files on your website, you can actually upload your slides to your website. with one click ("Publish") with a password entry. This is *highly* secure, and what I do. See the final part of this readme for details.
 
